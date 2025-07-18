@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@conduktor](https://github.com/conduktor) in [conduktor/kafka-stack-docker-compose](https://github.com/conduktor/kafka-stack-docker-compose).** Imported under the **Apache-2.0** license with the original commit history, license, and credits preserved.
-
----
-
 # kafka-stack-docker-compose
 
 [![CI](https://github.com/conduktor/kafka-stack-docker-compose/actions/workflows/main.yml/badge.svg)](https://github.com/conduktor/kafka-stack-docker-compose/actions/workflows/main.yml)
